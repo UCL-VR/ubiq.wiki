@@ -2,7 +2,7 @@ Please see [this page](https://ucl-vr.github.io/ubiq/nexus/) for information abo
 
 - ubiq-0.0.6 is running on 8001.
 - ubiq-0.0.7 is running on 8004.
-- ubiq-master is running on 8002 (tcp) and 8003 (ws).
-- Otto is borrowing 8005 (tcp).
+- ubiq-0.1.0 is running on 8002 (tcp) and 8003 (ws).
+- ubiq-master is running on 8005 (tcp) and 8006 (ws).
 
-The next release will be 0.1.0.
+The next release will be 0.2.0.
