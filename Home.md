@@ -1,6 +1,6 @@
-Welcome to the ubiq wiki!
+Welcome to the Ubiq wiki!
 
-Documentation is available at https://ucl-vr.github.io/ubiq/
+Information and documentation is available at https://ubiq.online
 
 The state of Nexus is available at https://github.com/UCL-VR/ubiq/wiki/Nexus
 
